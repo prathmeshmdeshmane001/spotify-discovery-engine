@@ -1,86 +1,85 @@
 {
   "total_reviews": 52,
   "discovery_related": {
-    "count": 52,
-    "percent": 100.0
+    "count": 51,
+    "percent": 98.1
   },
   "by_frustration_type": {
-    "stale_recommendations": 24,
-    "control_loss": 12,
-    "algorithmic_sameness": 7,
-    "over_personalization": 3,
+    "stale_recommendations": 23,
+    "control_loss": 11,
+    "over_personalization": 5,
+    "algorithmic_sameness": 5,
     "poor_new_release_surfacing": 2,
     "discovery_friction": 2,
+    "none": 1,
     "filter_bubble_lock_in": 1,
     "context_blindness": 1
   },
   "by_segment": {
     "active_explorer": 44,
     "podcast_first": 3,
-    "lapsed_explorer": 2,
     "passive_listener": 2,
+    "lapsed_explorer": 1,
     "unknown": 1
   },
   "by_desired_behavior": {
-    "find_new_artists": 26,
-    "break_routine": 15,
+    "find_new_artists": 28,
+    "break_routine": 13,
     "none": 9,
-    "rediscover_back_catalog": 1,
     "match_mood_or_context": 1
   },
   "by_source": {
-    "forum": 40,
+    "forum": 39,
     "social": 12
   },
   "segment_x_frustration_crosstab": {
     "active_explorer": {
-      "stale_recommendations": 21,
+      "stale_recommendations": 20,
+      "over_personalization": 5,
       "control_loss": 8,
+      "algorithmic_sameness": 5,
       "poor_new_release_surfacing": 2,
-      "over_personalization": 3,
-      "algorithmic_sameness": 6,
       "discovery_friction": 2,
       "filter_bubble_lock_in": 1,
       "context_blindness": 1
+    },
+    "lapsed_explorer": {
+      "stale_recommendations": 1
     },
     "podcast_first": {
       "control_loss": 2,
       "stale_recommendations": 1
     },
-    "lapsed_explorer": {
-      "stale_recommendations": 1,
-      "algorithmic_sameness": 1
+    "unknown": {
+      "none": 1
     },
     "passive_listener": {
       "stale_recommendations": 1,
       "control_loss": 1
-    },
-    "unknown": {
-      "control_loss": 1
     }
   },
   "top_root_causes": {
+    "Algorithm over-personalizes, limiting variety.": 2,
     "Repeated artists in weekly playlists": 2,
-    "Repeated songs in daily mixes cause frustration.": 1,
-    "Lack of control over recommendations after listening to non-music content": 1,
+    "Shuffle algorithm saves order, causing repeats": 1,
+    "Shuffle repeats songs, limiting variety.": 1,
+    "Blocked artists still appear in recommendations.": 1,
     "Same songs repeated in daily mixes": 1,
-    "Playlists repeat same songs, causing boredom": 1,
-    "Repeated recommendations of previously heard or disliked music.": 1,
+    "Repeated tracks appear despite dismissals": 1,
     "Algorithm repeats songs, limiting new discoveries.": 1,
-    "Recommendations skewed by unauthorized listening": 1,
-    "AI-generated songs flood Release Radar.": 1,
-    "Algorithm repeats same tracks despite dismissals.": 1
+    "Repeated songs in daily mixes": 1,
+    "Repeated songs in Smart Shuffle cause lack of discovery.": 1
   },
   "top_unmet_needs": {
-    "Variety in recommendations": 2,
-    "Variety in recommendations.": 2,
+    "Variety in recommendations": 4,
+    "Need for diverse, new music.": 2,
+    "Discover new artists": 2,
     "Control over recommendation content.": 2,
-    "Need variety and new music.": 1,
-    "Option to disable recommendations for disliked content": 1,
-    "Need variety in playlist content": 1,
-    "Ability to filter out unwanted or repeated songs.": 1,
+    "Variety in shuffle play": 1,
+    "Need true random mix.": 1,
+    "Control over blocked artists in recommendations.": 1,
+    "Variety in recommended songs": 1,
     "Variety without repeats.": 1,
-    "Need to reset recommendations": 1,
-    "Need authentic human-created music.": 1
+    "Need variety and new artists.": 1
   }
 }
