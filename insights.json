@@ -5,13 +5,12 @@
     "percent": 98.1
   },
   "by_frustration_type": {
-    "stale_recommendations": 23,
-    "control_loss": 11,
+    "stale_recommendations": 25,
+    "control_loss": 12,
     "over_personalization": 5,
-    "algorithmic_sameness": 5,
+    "algorithmic_sameness": 3,
     "poor_new_release_surfacing": 2,
     "discovery_friction": 2,
-    "none": 1,
     "filter_bubble_lock_in": 1,
     "context_blindness": 1
   },
@@ -23,8 +22,8 @@
     "unknown": 1
   },
   "by_desired_behavior": {
-    "find_new_artists": 28,
-    "break_routine": 13,
+    "find_new_artists": 27,
+    "break_routine": 14,
     "none": 9,
     "match_mood_or_context": 1
   },
@@ -33,15 +32,19 @@
     "social": 12
   },
   "segment_x_frustration_crosstab": {
+    "passive_listener": {
+      "stale_recommendations": 1,
+      "control_loss": 1
+    },
     "active_explorer": {
-      "stale_recommendations": 20,
-      "over_personalization": 5,
       "control_loss": 8,
-      "algorithmic_sameness": 5,
+      "stale_recommendations": 22,
+      "over_personalization": 5,
       "poor_new_release_surfacing": 2,
       "discovery_friction": 2,
       "filter_bubble_lock_in": 1,
-      "context_blindness": 1
+      "context_blindness": 1,
+      "algorithmic_sameness": 3
     },
     "lapsed_explorer": {
       "stale_recommendations": 1
@@ -51,35 +54,31 @@
       "stale_recommendations": 1
     },
     "unknown": {
-      "none": 1
-    },
-    "passive_listener": {
-      "stale_recommendations": 1,
       "control_loss": 1
     }
   },
   "top_root_causes": {
-    "Algorithm over-personalizes, limiting variety.": 2,
     "Repeated artists in weekly playlists": 2,
-    "Shuffle algorithm saves order, causing repeats": 1,
-    "Shuffle repeats songs, limiting variety.": 1,
+    "Algorithm over-personalizes, limiting variety.": 2,
+    "Playlists repeat same songs, causing boredom": 1,
     "Blocked artists still appear in recommendations.": 1,
+    "Account hacked, skewed recommendations": 1,
     "Same songs repeated in daily mixes": 1,
-    "Repeated tracks appear despite dismissals": 1,
+    "Repeated songs in daily mixes cause frustration": 1,
+    "Shuffle order saved, causing repeated songs": 1,
     "Algorithm repeats songs, limiting new discoveries.": 1,
-    "Repeated songs in daily mixes": 1,
-    "Repeated songs in Smart Shuffle cause lack of discovery.": 1
+    "Same songs repeated in recommendations.": 1
   },
   "top_unmet_needs": {
-    "Variety in recommendations": 4,
-    "Need for diverse, new music.": 2,
-    "Discover new artists": 2,
-    "Control over recommendation content.": 2,
-    "Variety in shuffle play": 1,
-    "Need true random mix.": 1,
-    "Control over blocked artists in recommendations.": 1,
-    "Variety in recommended songs": 1,
+    "Variety in recommendations": 2,
+    "Need variety in recommendations.": 2,
+    "Variety in music recommendations": 1,
+    "Control over recommendation filtering.": 1,
+    "Need to reset recommendations": 1,
+    "Need variety and new music": 1,
+    "Variety in shuffle playback": 1,
     "Variety without repeats.": 1,
-    "Need variety and new artists.": 1
+    "Need variety and new artists.": 1,
+    "Variety in shuffle playback.": 1
   }
 }
