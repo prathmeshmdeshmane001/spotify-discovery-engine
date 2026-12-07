@@ -5,12 +5,12 @@
     "percent": 98.1
   },
   "by_frustration_type": {
-    "stale_recommendations": 25,
+    "stale_recommendations": 23,
     "control_loss": 12,
+    "algorithmic_sameness": 5,
     "over_personalization": 5,
-    "algorithmic_sameness": 3,
-    "poor_new_release_surfacing": 2,
     "discovery_friction": 2,
+    "poor_new_release_surfacing": 2,
     "filter_bubble_lock_in": 1,
     "context_blindness": 1
   },
@@ -22,8 +22,8 @@
     "unknown": 1
   },
   "by_desired_behavior": {
-    "find_new_artists": 27,
-    "break_routine": 14,
+    "find_new_artists": 26,
+    "break_routine": 15,
     "none": 9,
     "match_mood_or_context": 1
   },
@@ -32,53 +32,53 @@
     "social": 12
   },
   "segment_x_frustration_crosstab": {
-    "passive_listener": {
-      "stale_recommendations": 1,
-      "control_loss": 1
-    },
     "active_explorer": {
-      "control_loss": 8,
-      "stale_recommendations": 22,
-      "over_personalization": 5,
-      "poor_new_release_surfacing": 2,
+      "stale_recommendations": 20,
+      "algorithmic_sameness": 5,
       "discovery_friction": 2,
+      "poor_new_release_surfacing": 2,
+      "control_loss": 8,
+      "over_personalization": 5,
       "filter_bubble_lock_in": 1,
-      "context_blindness": 1,
-      "algorithmic_sameness": 3
+      "context_blindness": 1
     },
     "lapsed_explorer": {
       "stale_recommendations": 1
     },
-    "podcast_first": {
-      "control_loss": 2,
-      "stale_recommendations": 1
+    "passive_listener": {
+      "stale_recommendations": 1,
+      "control_loss": 1
     },
     "unknown": {
       "control_loss": 1
+    },
+    "podcast_first": {
+      "control_loss": 2,
+      "stale_recommendations": 1
     }
   },
   "top_root_causes": {
-    "Repeated artists in weekly playlists": 2,
     "Algorithm over-personalizes, limiting variety.": 2,
-    "Playlists repeat same songs, causing boredom": 1,
-    "Blocked artists still appear in recommendations.": 1,
-    "Account hacked, skewed recommendations": 1,
+    "Same songs keep resurfacing after dismissal.": 1,
+    "Recommendations mostly repeat familiar songs.": 1,
+    "Limited variety in Spotify's daily discovery": 1,
     "Same songs repeated in daily mixes": 1,
-    "Repeated songs in daily mixes cause frustration": 1,
-    "Shuffle order saved, causing repeated songs": 1,
+    "AI-generated songs flood Release Radar.": 1,
     "Algorithm repeats songs, limiting new discoveries.": 1,
-    "Same songs repeated in recommendations.": 1
+    "Blocked artists still appear in recommendations.": 1,
+    "Repeated artists in weekly playlists": 1,
+    "Repeated recommendations of previously heard or disliked songs.": 1
   },
   "top_unmet_needs": {
+    "Need fresh recommendations.": 2,
     "Variety in recommendations": 2,
-    "Need variety in recommendations.": 2,
-    "Variety in music recommendations": 1,
-    "Control over recommendation filtering.": 1,
-    "Need to reset recommendations": 1,
-    "Need variety and new music": 1,
-    "Variety in shuffle playback": 1,
+    "Need for diverse, new music.": 2,
+    "Discover new artists across genres.": 2,
+    "Control over recommendation content.": 2,
+    "Need more unfamiliar music discovery.": 1,
+    "Better daily discovery algorithm": 1,
+    "Need authentic human-created music.": 1,
     "Variety without repeats.": 1,
-    "Need variety and new artists.": 1,
-    "Variety in shuffle playback.": 1
+    "Control over recommendations.": 1
   }
 }
