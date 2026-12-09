@@ -5,12 +5,12 @@
     "percent": 98.1
   },
   "by_frustration_type": {
-    "stale_recommendations": 23,
+    "stale_recommendations": 24,
     "control_loss": 12,
-    "algorithmic_sameness": 5,
     "over_personalization": 5,
-    "discovery_friction": 2,
+    "algorithmic_sameness": 4,
     "poor_new_release_surfacing": 2,
+    "discovery_friction": 2,
     "filter_bubble_lock_in": 1,
     "context_blindness": 1
   },
@@ -22,9 +22,9 @@
     "unknown": 1
   },
   "by_desired_behavior": {
-    "find_new_artists": 28,
-    "break_routine": 14,
-    "none": 8,
+    "find_new_artists": 26,
+    "break_routine": 15,
+    "none": 9,
     "match_mood_or_context": 1
   },
   "by_source": {
@@ -33,13 +33,13 @@
   },
   "segment_x_frustration_crosstab": {
     "active_explorer": {
-      "stale_recommendations": 20,
-      "algorithmic_sameness": 5,
-      "control_loss": 8,
       "over_personalization": 5,
-      "discovery_friction": 2,
+      "control_loss": 8,
+      "stale_recommendations": 21,
       "poor_new_release_surfacing": 2,
+      "discovery_friction": 2,
       "filter_bubble_lock_in": 1,
+      "algorithmic_sameness": 4,
       "context_blindness": 1
     },
     "lapsed_explorer": {
@@ -58,27 +58,27 @@
     }
   },
   "top_root_causes": {
-    "Repeated artists in weekly playlists": 2,
     "Algorithm over-personalizes, limiting variety.": 2,
-    "Same songs repeated across all genres.": 1,
-    "Recommendations mostly repeat familiar songs.": 1,
-    "Algorithm repeats anime covers.": 1,
+    "Same songs repeated across all genres": 2,
+    "Repeated artists in weekly playlists": 2,
+    "Unauthorized listening altered my recommendation algorithm.": 1,
     "Same songs repeated in daily mixes": 1,
-    "No option to stop recommendations after switching content": 1,
+    "Shuffle algorithm repeats songs, limiting variety": 1,
     "Algorithm repeats songs, limiting new discoveries.": 1,
-    "Repeated songs cause lack of variety": 1,
+    "Algorithm stuck on anime covers": 1,
+    "AI-generated songs flood Release Radar.": 1,
     "Blocked artists still appear in recommendations.": 1
   },
   "top_unmet_needs": {
-    "Variety in recommendations.": 2,
-    "Variety in recommendations": 2,
+    "Variety in recommendations": 3,
     "Control over recommendation filtering": 2,
     "Need variety in recommendations": 2,
     "Discover new artists": 2,
-    "Need more unfamiliar music discovery.": 1,
-    "Variety beyond anime covers.": 1,
-    "Control over recommendation settings": 1,
+    "Desire for diverse, new music.": 1,
+    "Need to reset recommendations.": 1,
+    "Need true random shuffle": 1,
     "Variety without repeats.": 1,
-    "Discover new artists, not repeats": 1
+    "Variety beyond anime covers": 1,
+    "Need better filtering for human-created releases.": 1
   }
 }
