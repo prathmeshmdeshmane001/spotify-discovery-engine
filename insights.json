@@ -7,25 +7,25 @@
   "by_frustration_type": {
     "stale_recommendations": 24,
     "control_loss": 11,
-    "over_personalization": 6,
+    "over_personalization": 4,
     "algorithmic_sameness": 4,
+    "discovery_friction": 3,
     "poor_new_release_surfacing": 2,
-    "discovery_friction": 2,
+    "none": 1,
     "filter_bubble_lock_in": 1,
     "context_blindness": 1
   },
   "by_segment": {
-    "active_explorer": 44,
+    "active_explorer": 43,
+    "lapsed_explorer": 2,
     "passive_listener": 2,
     "podcast_first": 2,
-    "unknown": 2,
-    "lapsed_explorer": 1
+    "unknown": 2
   },
   "by_desired_behavior": {
-    "find_new_artists": 25,
+    "find_new_artists": 27,
     "break_routine": 15,
-    "none": 10,
-    "match_mood_or_context": 1
+    "none": 9
   },
   "by_source": {
     "forum": 39,
@@ -34,16 +34,17 @@
   "segment_x_frustration_crosstab": {
     "active_explorer": {
       "stale_recommendations": 21,
-      "control_loss": 7,
-      "algorithmic_sameness": 4,
-      "over_personalization": 6,
+      "control_loss": 8,
+      "over_personalization": 4,
       "poor_new_release_surfacing": 2,
-      "discovery_friction": 2,
+      "discovery_friction": 3,
       "filter_bubble_lock_in": 1,
-      "context_blindness": 1
+      "context_blindness": 1,
+      "algorithmic_sameness": 3
     },
     "lapsed_explorer": {
-      "stale_recommendations": 1
+      "stale_recommendations": 1,
+      "algorithmic_sameness": 1
     },
     "passive_listener": {
       "stale_recommendations": 1,
@@ -53,32 +54,32 @@
       "control_loss": 2
     },
     "unknown": {
-      "control_loss": 1,
+      "none": 1,
       "stale_recommendations": 1
     }
   },
   "top_root_causes": {
     "Repeated artists in weekly playlists": 2,
-    "Algorithm over-personalizes, limiting variety.": 2,
-    "Shuffle order saved, causing repeated songs": 1,
+    "Repeated songs, no new discovery.": 1,
     "Same songs repeated in daily mixes": 1,
-    "Shuffle repeats songs, limiting variety.": 1,
+    "Repeated recommendations of previously heard or disliked music.": 1,
     "Algorithm repeats songs, limiting new discoveries.": 1,
-    "Blocked artists still appear in recommendations.": 1,
-    "Repeated songs in Smart Shuffle cause lack of discovery.": 1,
-    "Recommendations lack new, unfamiliar tracks.": 1,
-    "Artist appears despite block request": 1
+    "Recommendations skewed by unauthorized listening": 1,
+    "Repetitive recommendations causing boredom": 1,
+    "Algorithm repeats anime covers despite dislikes": 1,
+    "Artist appears despite block request": 1,
+    "No way to exclude unwanted content from recommendations.": 1
   },
   "top_unmet_needs": {
-    "Variety in recommendations": 3,
-    "Control over recommendation filtering": 2,
-    "Control over recommendation content": 2,
+    "Variety in recommendations": 5,
+    "Control over recommendation filtering.": 2,
     "Need fresh, diverse music suggestions.": 2,
-    "Variety in shuffle playback": 1,
-    "Need true random mix.": 1,
+    "Find new artists.": 1,
+    "Ability to filter out unwanted or repeated songs.": 1,
     "Variety without repeats.": 1,
-    "Control over recommendations.": 1,
+    "Need to reset recommendation algorithm": 1,
     "Discover new artists": 1,
-    "Need variety and new artists.": 1
+    "Variety in music selection": 1,
+    "Variety beyond anime covers": 1
   }
 }
