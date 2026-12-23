@@ -5,10 +5,10 @@
     "percent": 98.1
   },
   "by_frustration_type": {
-    "stale_recommendations": 24,
+    "stale_recommendations": 25,
     "control_loss": 10,
     "over_personalization": 5,
-    "algorithmic_sameness": 4,
+    "algorithmic_sameness": 3,
     "poor_new_release_surfacing": 2,
     "discovery_friction": 2,
     "context_blindness": 2,
@@ -23,9 +23,9 @@
     "lapsed_explorer": 1
   },
   "by_desired_behavior": {
-    "find_new_artists": 27,
-    "break_routine": 14,
-    "none": 9,
+    "find_new_artists": 24,
+    "break_routine": 16,
+    "none": 10,
     "match_mood_or_context": 1
   },
   "by_source": {
@@ -33,26 +33,26 @@
     "social": 12
   },
   "segment_x_frustration_crosstab": {
-    "active_explorer": {
-      "stale_recommendations": 21,
-      "control_loss": 7,
-      "over_personalization": 5,
-      "poor_new_release_surfacing": 2,
-      "discovery_friction": 2,
-      "filter_bubble_lock_in": 1,
-      "context_blindness": 2,
-      "algorithmic_sameness": 4
-    },
-    "lapsed_explorer": {
-      "stale_recommendations": 1
-    },
     "unknown": {
       "none": 1,
       "stale_recommendations": 1
     },
+    "active_explorer": {
+      "stale_recommendations": 22,
+      "poor_new_release_surfacing": 2,
+      "control_loss": 7,
+      "over_personalization": 5,
+      "discovery_friction": 2,
+      "filter_bubble_lock_in": 1,
+      "context_blindness": 2,
+      "algorithmic_sameness": 3
+    },
     "passive_listener": {
       "stale_recommendations": 1,
       "control_loss": 1
+    },
+    "lapsed_explorer": {
+      "stale_recommendations": 1
     },
     "podcast_first": {
       "control_loss": 2
@@ -60,26 +60,26 @@
   },
   "top_root_causes": {
     "Repeated artists in weekly playlists": 2,
-    "Same songs repeated across all genres": 2,
     "Algorithm over-personalizes, limiting variety.": 2,
-    "Repeated anime covers dominate Discover Weekly.": 1,
+    "Algorithm chooses music without user control": 1,
+    "Algorithm repeats same tracks despite dismissals": 1,
+    "Playlists repeat same songs, causing boredom": 1,
     "Same songs repeated in daily mixes": 1,
     "Algorithm repeats songs, limiting new discoveries.": 1,
-    "Shuffle algorithm repeats songs, limiting variety": 1,
-    "Account hacked, skewed recommendations": 1,
-    "Artist appears despite block request": 1,
-    "Recommendations too similar, lacking variety.": 1
+    "AI-generated songs flood Release Radar.": 1,
+    "Shuffle repeats songs, limiting variety.": 1,
+    "Repeated songs in daily mixes cause frustration": 1
   },
   "top_unmet_needs": {
-    "Variety in recommendations": 5,
-    "Need fresh, diverse music recommendations.": 2,
-    "Need for diverse, new music recommendations.": 2,
-    "Ability to remove unwanted recommendations.": 1,
-    "Variety without repeats.": 1,
-    "Discover new artists": 1,
-    "Need true random mix": 1,
-    "Need to reset recommendations": 1,
-    "Control over recommendation filtering": 1,
-    "Need more diverse, new music.": 1
+    "Variety in recommendations": 3,
+    "Control over recommendation filtering": 2,
+    "Need diverse recommendations across genres": 2,
+    "Need for diverse, new music.": 2,
+    "Need fresh, diverse music suggestions.": 2,
+    "User wants control over recommendations": 1,
+    "Need fresh recommendations after dismissing old songs": 1,
+    "Need variety in music selection": 1,
+    "Need diverse new artists": 1,
+    "Variety without repeats.": 1
   }
 }
